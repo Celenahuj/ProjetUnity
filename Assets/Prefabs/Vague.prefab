@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 6401957395482643940}
   - component: {fileID: 5718928583877041707}
   - component: {fileID: 3134831613467624071}
+  - component: {fileID: 4594782686636956217}
   m_Layer: 0
   m_Name: Vague
   m_TagString: Untagged
@@ -68,7 +69,9 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: bbf900aeeebcd4ebebb9f0c125091bc9, type: 2}
+  - {fileID: 2100000, guid: c97bf0e95141b41f8a610362cc5cc70c, type: 2}
+  - {fileID: 2100000, guid: a6073be27b91c4e5ebc6185dd1e3dc8e, type: 2}
+  - {fileID: 2100000, guid: d6e4e90824ef24377b51b35eb704580a, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -126,3 +129,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Vague
   vitesse: 6
+--- !u!114 &4594782686636956217
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3403991708785055056}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cf6842b73974435cb8d2deeafbf26aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ApparenceVague
+  eauPrincipale: {fileID: 2100000, guid: c97bf0e95141b41f8a610362cc5cc70c, type: 2}
+  eauClaire: {fileID: 2100000, guid: a6073be27b91c4e5ebc6185dd1e3dc8e, type: 2}
+  ecume: {fileID: 2100000, guid: d6e4e90824ef24377b51b35eb704580a, type: 2}
+  nombreEcumes: 24
+  amplitude: 0.06
+  vitesseAnimation: 4

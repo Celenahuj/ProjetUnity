@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
@@ -8,8 +7,9 @@ public class GenerateurPlateau : MonoBehaviour
     [Header("Dimensions du plateau")]
     public int lignes = 6;
     public int colonnes = 6;
-    public float tailleCase = 2.9f;
+    public float tailleCase = 2.85f;
     public float espacement = 3f;
+    public float epaisseurCase = 0.4f;
 
     [Header("Materiaux")]
     public Material materiauNormal;
@@ -62,12 +62,15 @@ public class GenerateurPlateau : MonoBehaviour
 
                 casePlateau.transform.localPosition = new Vector3(
                     colonne * espacement - decalageX,
-                    0.05f,
+                    0.1f - epaisseurCase / 2f,
                     ligne * espacement - decalageZ
                 );
 
-                casePlateau.transform.localScale =
-                    new Vector3(tailleCase, 0.1f, tailleCase);
+                casePlateau.transform.localScale = new Vector3(
+                    tailleCase,
+                    epaisseurCase,
+                    tailleCase
+                );
 
                 casePlateau.GetComponent<Renderer>().material =
                     materiauNormal;
