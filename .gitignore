@@ -139,3 +139,5 @@ crashlytics-build.properties
 # Outil local utilisé pour préparer les scènes. Il ne fait pas partie du cours.
 /Assets/Editor/MontageCours.cs
 /Assets/Editor/MontageCours.cs.meta
+
+.DS_Store
