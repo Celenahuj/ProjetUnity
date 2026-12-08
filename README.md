@@ -1,32 +1,37 @@
-# Arène de survie
+# À contre-courant
 
-Cours de jeu 3D, BUT3 MMI, IUT de Limoges. Unity **6000.5.10f1**.
+## Présentation du projet
 
-Les diaporamas sont à côté du projet, dans le dossier `slides`.
+À contre-courant est un jeu de survie en 3D développé avec Unity. Le joueur évolue sur un plateau composé de cases qui disparaissent progressivement. Il doit éviter les vagues qui traversent le plateau tout en faisant attention à ne pas tomber dans le vide.
 
-## Quelle branche ouvrir
+L'objectif est de survivre pendant 60 secondes.
 
-| Moment | Commande |
-| --- | --- |
-| Séance 1 | `git checkout seance-01` |
-| Séance 2 | `git checkout seance-02` |
-| Séance 3 | `git checkout seance-03` |
-| Séance 4 | `git checkout seance-04` |
-| Séance 5 | `git checkout seance-05` |
-| Séance 6 | `git checkout seance-06` |
-| Séance 7 | `git checkout seance-07` |
-| Séance 8 | `git checkout seance-08` |
-| Séance 9, sujet | `git checkout seance-09` |
-| Projet des étudiants | `git checkout depart-projet` |
+## Commandes
 
-`main` est la démo terminée, la même que `seance-09`.
+- **Flèches directionnelles ou ZQSD** : se déplacer.
+- **Espace** : sauter.
+- **R** : recommencer lorsque la partie est terminée.
 
-Après un `checkout`, revenir dans Unity. Si l’éditeur demande de recharger, accepter.
+## Fonctionnalités réalisées
 
-## Touches
+- Génération automatique du plateau.
+- Déplacement et saut du personnage.
+- Caméra avec une vue isométrique.
+- Disparition progressive des cases.
+- Génération automatique des vagues pendant la partie.
+- Détection des collisions et des chutes dans le vide.
+- Chronomètre de 60 secondes.
+- Écrans de victoire et de défaite.
+- Possibilité de recommencer une partie.
 
-Flèches ou ZQSD pour se déplacer. Espace pour sauter. R pour recommencer quand la partie est finie.
+## Difficultés rencontrées
 
-## Rendu du projet
+J'ai notamment rencontré des difficultés concernant le positionnement de la caméra, la gestion des collisions et l'affichage des écrans de fin de partie. J'ai également dû corriger un problème de réapparition du personnage lorsque celui-ci tombait dans le vide.
 
-Le sujet est dans `SUJET.md`. On rend le dossier sans `Library`, `Temp`, `Logs` ni `obj`.
+## Améliorations envisagées
+
+J'aurais aimé approfondir l'aspect visuel du jeu, notamment en ajoutant des animations aux vagues, des effets visuels lors de la disparition des cases et des effets sonores pour rendre le jeu plus immersif.
+
+## Conclusion
+
+Ce projet m'a permis de découvrir le développement d'un jeu en 3D avec Unity, notamment la gestion de la physique, des collisions, de la génération d'objets et des interfaces utilisateur.
